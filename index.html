@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balirwa Alvin Daniel</title>
+<meta name="description" content="Full-stack engineer in Kampala, Uganda. Dial the 3D phone, try to break a real loan workflow and spin a qubit: working demos of software built for feature phones and weak signal.">
+<meta name="claude:search" content="A personal portfolio site for a full-stack engineer in Kampala. Visitors dial a 3D feature phone to get around, test a loan workflow, turn a qubit on a Bloch sphere and filter projects by tool. Lime LCD green, near-black and orange, with pixel textures.">
+<link rel="canonical" href="https://balirwaalvin.github.io/">
+<meta name="theme-color" content="#c8d94a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Balirwa Alvin Daniel, full-stack engineer">
+<meta property="og:description" content="Dial the phone. It works.">
+<meta property="og:url" content="https://balirwaalvin.github.io/">
+<meta property="og:image" content="https://balirwaalvin.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="js/main.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Balirwa Alvin Daniel","jobTitle":"Full-stack engineer","url":"https://balirwaalvin.github.io/","address":{"@type":"PostalAddress","addressLocality":"Kampala","addressCountry":"UG"},"worksFor":{"@type":"Organization","name":"Treez Africa","url":"https://treez.tech"},"sameAs":["https://github.com/balirwaalvin","https://linkedin.com/in/balirwa-alvin","https://x.com/badd_ug"]}</script>
+</head>
+<body>
+<a class="skip" href="#pdm">Skip to the work</a>
+<header>
+  <a href="#top" class="me">Alvin</a>
+  <nav aria-label="Main"><a href="#pdm">Work</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <span id="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</header>
+<main>
+<section id="top">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero">
+    <div class="intro">
+      <h1 id="name" aria-label="Balirwa Alvin Daniel"><span aria-hidden="true">Balirwa</span><span aria-hidden="true">Alvin</span><span aria-hidden="true">Daniel</span></h1>
+      <p class="lead">I'm a full-stack engineer in Kampala. I build software for the phones people already have and the signal they actually get.</p>
+      <p class="act"><button type="button" id="dial" class="btn">Dial *256#</button><a class="btn line" href="#pdm">See the work</a></p>
+      <p class="hint">The phone works. Press its keys, or click it and type. <button type="button" id="tones" aria-pressed="false">Key tones</button></p>
+    </div>
+    <div id="stage" tabindex="0" role="group" aria-label="A working phone. Dial star 256 hash, then Call. Type digits, Enter to call, Escape to end.">
+      <div id="plain"><div id="lcd" role="status"></div><div id="pad"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pdm" class="paper" data-nav="pdm">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="split">
+      <h2>PDM Tracking System</h2>
+      <div>
+        <p class="lead">Uganda's Parish Development Model lends money to households through parish SACCOs. This prototype follows every shilling from the village to the ministry, on one shared record.</p>
+        <p class="links"><a href="https://pdm.treez.tech">Open the live system</a><a href="https://github.com/balirwaalvin/pdm-tracking-system">Code on GitHub</a></p>
+      </div>
+    </div>
+    <dl class="facts"><div><dt>roles, each with its own workspace</dt><dd>10</dd></div><div><dt>automated tests</dt><dd>291</dd></div><div><dt>languages on USSD, English and Luganda</dt><dd>2</dd></div><div><dt>commits on GitHub</dt><dd>356</dd></div></dl>
+    <div id="journey" role="tablist" aria-label="Stages of a loan"></div>
+    <div id="panel" role="tabpanel">
+      <p id="caption"></p>
+      <div class="screen"><img id="shot" src="assets/pdm/duplicate-nin-refused.webp" alt="" width="1440" height="900"><canvas id="veil" aria-hidden="true"></canvas></div>
+    </div>
+    <p class="small">A student prototype for a Uganda Christian University course. Every person and figure on screen is sample data, and it is not a government system.</p>
+  </div>
+</section>
+
+<section class="orange" data-nav="pdm">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="split">
+      <h2>Try to approve your own loan</h2>
+      <p class="lead">These are the system's real rules, ported from its workflow code. Pick a person, make a move, and see who gets stopped.</p>
+    </div>
+    <ol id="rail" aria-label="Loan progress"></ol>
+    <div class="game">
+      <div><h3>Act as</h3><div id="people"></div><h3>Make a move</h3><div id="moves"></div>
+        <p id="verdict" role="status">Pick a person, then a move.</p></div>
+      <div class="trail"><h3>Audit trail</h3><ul id="log"></ul><button type="button" id="reset" class="btn line">Reset the loan</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="omega" class="dark" data-nav="pdm">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap duo">
+    <canvas id="bloch" role="img" aria-label="A Bloch sphere showing the state of one qubit. Drag to turn it."></canvas>
+    <div>
+      <h2>Omega</h2>
+      <p class="lead">An installable web app for UCU's Quantum Computing Chapter: lessons, a circuit playground and a 3D Bloch sphere. This is a small one. Drag it, then apply a gate.</p>
+      <div id="gates"></div>
+      <p id="qsay" role="status">The arrow is one qubit, resting at |0⟩.</p>
+      <div class="odds"><span>Reads 0</span><div><i id="p0"></i></div><b id="n0"></b><span>Reads 1</span><div><i id="p1"></i></div><b id="n1"></b></div>
+      <p class="act"><button type="button" id="measure" class="btn">Measure it</button></p>
+      <p class="uses">Next.js, TypeScript, Three.js, Clerk</p>
+      <p class="links"><a href="https://github.com/balirwaalvin/Omega-Quantum-Chapter">Code on GitHub</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="paper" data-nav="projects">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>More projects, by tool</h2>
+    <p class="lead">Choose a tool to see where I've used it. Open a project for the details.</p>
+    <div id="tools" role="group" aria-label="Filter by tool"></div>
+    <p id="count" role="status"></p>
+    <div id="list">
+        <details id="p-edupay" name="project" data-tools="Node.js,Express,PostgreSQL">
+          <summary><span class="icon" data-icon="till"></span><b>EduPay</b><span>School payroll where nobody can pay themselves</span></summary>
+          <div class="more"><div><p>Accountants process payroll, HR approves it, and only then can payments be recorded. The rule that the processor never approves their own run is a database constraint, so no bug in the app can get round it. Two-factor sign-in included.</p><p class="uses">Node.js, Express, PostgreSQL</p><p class="links"><a href="https://github.com/balirwaalvin/EduPay-System">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-nutrican" name="project" data-tools="React,TypeScript,Gemini,Appwrite">
+          <summary><span class="icon" data-icon="leaf"></span><b>NutriCan</b><span>Nutrition help for people in cervical cancer care</span></summary>
+          <div class="more pic"><div><p>Seven-day meal plans shaped by diagnosis and treatment phase, built from food people actually eat here. A checker marks any food as safe, limit or avoid, and a journal charts weight, blood pressure and energy.</p><p class="uses">React, TypeScript, Gemini, Appwrite</p><p class="links"><a href="https://github.com/balirwaalvin/NutriCan-Mobile">Code on GitHub</a></p></div><img src="assets/work/nutrican.webp" alt="The NutriCan logo as a glossy 3D app icon" loading="lazy" width="900" height="690"></div>
+        </details>
+        <details id="p-treez" name="project" data-tools="JavaScript,Appwrite">
+          <summary><span class="icon" data-icon="net"></span><b>TREEZ Africa Systems</b><span>The company site, with no framework at all</span></summary>
+          <div class="more"><div><p>A multi-page site with a live Africa network map, a command palette and a four-step booking form. Its illustrations are drawn in code instead of bought as stock.</p><p class="uses">JavaScript, Appwrite</p><p class="links"><a href="https://treez.tech">Visit TREEZ Africa Systems</a><a href="https://github.com/balirwaalvin/TREEZ-AFRICA-Systems">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-intel" name="project" data-tools="React,TypeScript,Node.js,Express,Gemini">
+          <summary><span class="icon" data-icon="chat"></span><b>Treez Intelligence</b><span>Chat, voice and video in one AI platform</span></summary>
+          <div class="more"><div><p>Intelligent chat, real-time voice conversations and AI video generation, all running on Google's Gemini models.</p><p class="uses">React, TypeScript, Node.js, Express, Gemini</p><p class="links"><a href="https://github.com/balirwaalvin/treez-intelligence">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-campuscart" name="project" data-tools="Python,Django,PostgreSQL">
+          <summary><span class="icon" data-icon="cart"></span><b>CampusCart</b><span>A student marketplace with escrow</span></summary>
+          <div class="more"><div><p>Verified students buy and sell textbooks, electronics and hostel gear. Money is held until the buyer has checked the item. A course prototype: the mobile money payments are simulated.</p><p class="uses">Python, Django, PostgreSQL</p><p class="links"><a href="https://github.com/balirwaalvin/campuscart">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-eduscan" name="project" data-tools="Next.js,React,TypeScript,Appwrite">
+          <summary><span class="icon" data-icon="scan"></span><b>EduScan Intelligence</b><span>Class attendance by QR code</span></summary>
+          <div class="more pic"><div><p>Attendance for schools, with QR scanning in the browser, course and programme set-up, charts and spreadsheet export.</p><p class="uses">Next.js, React, TypeScript, Appwrite</p><p class="links"><a href="https://github.com/balirwaalvin/EduScan-Intelligence">Code on GitHub</a></p></div><img src="assets/work/eduscan.webp" alt="The EduScan Intelligence logo as a glossy 3D app icon" loading="lazy" width="900" height="690"></div>
+        </details>
+        <details id="p-sba" name="project" data-tools="Next.js,React,Appwrite">
+          <summary><span class="icon" data-icon="coin"></span><b>Smart Business Assistant</b><span>Bookkeeping by typing what happened</span></summary>
+          <div class="more"><div><p>Type “Sold 3 sodas to Grace on credit” and it records the product, quantity, customer and debt, then updates stock, profit and who owes what.</p><p class="uses">Next.js, React, Appwrite</p><p class="links"><a href="https://github.com/balirwaalvin/smart-business-assistant">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-swam" name="project" data-tools="React,TypeScript,Appwrite">
+          <summary><span class="icon" data-icon="grad"></span><b>Academic Monitoring System</b><span>Grades and well-being, side by side</span></summary>
+          <div class="more"><div><p>Administrators, teachers, counsellors, parents and students each get their own view. Attendance, grades and well-being reports together give early warning of a student at risk.</p><p class="uses">React, TypeScript, Appwrite</p><p class="links"><a href="https://github.com/balirwaalvin/academic-monitoring-system">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-lydi" name="project" data-tools="React,Python,Flask">
+          <summary><span class="icon" data-icon="book"></span><b>Lydistories</b><span>A digital library that takes mobile money</span></summary>
+          <div class="more pic"><div><p>Preview, buy and read books in the browser, with bookmarks and reading progress. Admins upload a PDF and its text is extracted automatically. Payments are simulated.</p><p class="uses">React, Python, Flask</p><p class="links"><a href="https://github.com/balirwaalvin/New-Lydistories">Code on GitHub</a></p></div><img src="assets/work/lydistories.webp" alt="The Lydistories logo as a glossy 3D app icon" loading="lazy" width="900" height="690"></div>
+        </details>
+        <details id="p-cdsu" name="project" data-tools="JavaScript,Supabase">
+          <summary><span class="icon" data-icon="path"></span><b>CDSU</b><span>Career guidance for young Ugandans</span></summary>
+          <div class="more"><div><p>The site of the Career Development Society of Uganda: a career self-assessment, a protected online reader for its book, member accounts, and an admin portal with its own webmail.</p><p class="uses">JavaScript, Supabase</p><p class="links"><a href="https://github.com/balirwaalvin/cdsu-main">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-chrysm" name="project" data-tools="JavaScript">
+          <summary><span class="icon" data-icon="gem"></span><b>CHRYSM</b><span>An agency site that moves</span></summary>
+          <div class="more"><div><p>Scroll reveals, glass surfaces and magnetic buttons, in plain HTML, CSS and JavaScript.</p><p class="uses">JavaScript</p><p class="links"><a href="https://github.com/balirwaalvin/chrysm">Code on GitHub</a></p></div></div>
+        </details>
+        <details id="p-blood" name="project" data-tools="Python,Flask">
+          <summary><span class="icon" data-icon="shirt"></span><b>Bloodford</b><span>A fashion label's online home</span></summary>
+          <div class="more pic"><div><p>A catalogue and brand site for a fashion label, served by a small Flask app.</p><p class="uses">Python, Flask</p><p class="links"><a href="https://github.com/balirwaalvin/bloodford-fashion-brand">Code on GitHub</a></p></div><img src="assets/work/bloodford.webp" alt="The Bloodford Fashion Brand logo" loading="lazy" width="900" height="600"></div>
+        </details>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="dark" data-nav="about">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="split">
+      <h2>Save now, send later</h2>
+      <p class="lead">I'm building an offline-first system for antenatal and postnatal follow-up. A visit is saved the moment it is recorded, and sent when the signal comes back. Try it.</p>
+    </div>
+    <div class="sync">
+      <div class="ctl"><button type="button" id="save" class="btn">Record a visit</button><button type="button" id="net" role="switch" aria-checked="false"><i></i>Signal</button></div>
+      <div class="box"><h3>On the phone</h3><ul id="queue"></ul></div>
+      <div class="box"><h3>On the server</h3><ul id="cloud"></ul></div>
+      <p id="sync" role="status"></p>
+    </div>
+    <ul class="rules">
+      <li><b>Design for the phone in the pocket.</b> If it works on a feature phone over a weak signal, it works everywhere.</li>
+      <li><b>Put rules where they can't be skipped.</b> Constraints belong in the system, not in a reminder.</li>
+      <li><b>Make it feel alive.</b> Motion and detail are how people know someone cared.</li>
+      <li><b>Ship, then sharpen.</b> Real users teach faster than perfect plans.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="lime" data-nav="about">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap duo about">
+    <div>
+      <h2>Engineer by logic, creator by instinct</h2>
+      <p class="lead">I'm a full-stack engineer at Treez Africa and a final-year IT student at Uganda Christian University.</p>
+      <p>Half of my work is systems: roles, approvals, audit trails, USSD menus and data that survives a power cut. The other half is what people see: 3D, motion and interfaces that make a hard thing feel simple. I like projects that need both.</p>
+      <p>Right now I'm building the maternal follow-up system above, Omega for the quantum chapter, and products for <a href="https://treez.tech">Treez Africa</a>.</p>
+      <p>I'm open to freelance work and collaborations.</p>
+    </div>
+    <canvas id="portrait" width="682" height="639" role="img" aria-label="Portrait of Balirwa Alvin Daniel in a dark suit, drawn in square dots. Point at it to see the photo."></canvas>
+  </div>
+</section>
+
+<section id="contact" class="dark" data-nav="contact">
+  <canvas class="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>Tell me what you need built</h2>
+    <a id="mail" href="mailto:sanyukalvin@gmail.com">sanyukalvin@gmail.com</a>
+    <p class="act"><button type="button" id="copy" class="btn">Copy address</button><a class="btn line" href="https://github.com/balirwaalvin">GitHub</a><a class="btn line" href="https://linkedin.com/in/balirwa-alvin">LinkedIn</a><a class="btn line" href="https://x.com/badd_ug">X</a></p>
+    <footer><span>It's <b id="clock">--:--</b> in Kampala</span><a href="https://github.com/balirwaalvin/balirwaalvin.github.io">How this site is made</a><a href="#top">Back to the phone</a></footer>
+  </div>
+</section>
+</main>
+</body>
+</html>
